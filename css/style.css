@@ -1241,3 +1241,8 @@ body ul.custom-list li::before {
     font-size: 20px;
 }
 
+.page-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 25px 80px;
+}
