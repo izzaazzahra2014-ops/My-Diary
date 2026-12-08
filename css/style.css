@@ -1217,3 +1217,26 @@ ul.custom-list li::before {
     color: #a78976;
     font-size: 20px;
 }
+body ul.custom-list {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+body ul.custom-list li {
+    list-style: none !important;
+    position: relative;
+    padding-left: 30px !important;
+}
+
+body ul.custom-list li::marker {
+    content: "";
+}
+
+body ul.custom-list li::before {
+    content: "♡" !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #a78976;
+    font-size: 20px;
+}
