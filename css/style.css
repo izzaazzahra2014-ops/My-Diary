@@ -1256,18 +1256,3 @@ body ul.custom-list li::before {
     color: #a78976;
     margin-right: 10px;
 }
-/* Custom Love Marker */
-.custom-list {
-    list-style: none;
-    padding-left: 0;
-}
-
-.custom-list li {
-    margin-bottom: 12px;
-}
-
-.custom-list li::before {
-    content: "♡";
-    color: #a78976;
-    margin-right: 10px;
-}
