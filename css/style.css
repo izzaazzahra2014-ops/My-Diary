@@ -1141,3 +1141,23 @@ body {
     display: block;
     margin: 0 auto;
 }
+.education-list {
+    padding-left: 25px;
+    margin-top: 20px;
+}
+
+.education-list li {
+    padding-left: 10px;
+    margin-bottom: 20px;
+    color: var(--dark-blue);
+}
+
+.education-list li strong {
+    color: var(--brown);
+}
+
+.education-list li p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 5px;
+}
